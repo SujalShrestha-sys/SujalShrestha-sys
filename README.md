@@ -1,4 +1,4 @@
-<img src="./assets/hero.svg" width="100%" alt="Sujal Shrestha spelled out in toy blocks on a studded baseplate, with a block character saying: I build web and mobile apps" />
+<img src="./assets/hero.svg" width="100%" alt="Sujal Shrestha spelled out in toy blocks on a studded baseplate, with a block character saying: Full-stack dev, building with AI" />
 
 <div align="center">
 
@@ -6,16 +6,15 @@
 
 </div>
 
-## 👋 About
+## About
 
-I'm Sujal, a full-stack developer who turns ideas into working web and mobile apps. I care about clean architecture, solid backends and actually shipping things.
+I'm Sujal, a full-stack developer with a strong interest in AI: how the tools work, and how to put them to good use.
 
-- 🧱 **Main build:** React and Next.js up front, Node.js and NestJS behind, Prisma and PostgreSQL underneath
-- 📱 **Mobile:** cross-platform apps with React Native, Expo and Expo Router
-- 🎯 **Current quest:** building complete end-to-end apps and going deeper on backend architecture
-- 🤝 **Co-op:** open to hackathons and team projects
+**Working with AI.** I use AI tools as part of how I build software, and I want to know where they help, where they fall short and why. To understand what's underneath, I'm also learning the basics of machine learning in Python.
 
-## 🕹️ Experiences
+**Full-stack development.** I build web apps with React and Next.js, mobile apps with React Native and Expo, and backends with NestJS and PostgreSQL.
+
+## Experiences
 
 <table>
   <tr>
@@ -75,11 +74,11 @@ I'm Sujal, a full-stack developer who turns ideas into working web and mobile ap
 
 </div>
 
-## 🎒 Inventory
+## Inventory
 
-<img src="./assets/inventory.svg" width="100%" alt="Tech stack: TypeScript, JavaScript, Java, Python, React, Next.js, React Native, Expo, Node.js, NestJS, Express, Prisma, PostgreSQL, MySQL, MongoDB, Tailwind CSS, Docker, Git, GitHub, Jest and Figma" />
+<img src="./assets/inventory.svg" width="100%" alt="Tech stack: TypeScript, JavaScript, Java, Python, React, Next.js, React Native, Expo, Node.js, NestJS, Express, Prisma, PostgreSQL, MySQL, MongoDB, scikit-learn, pandas, NumPy, Tailwind CSS, Docker, Git, GitHub, Jest and Figma" />
 
-## 🏆 Leaderboard
+## Leaderboard
 
 <div align="center">
 
@@ -90,6 +89,6 @@ I'm Sujal, a full-stack developer who turns ideas into working web and mobile ap
 
 </div>
 
-## 💬 Join my server
+## Join my server
 
 Got a project idea, or need one more player for a hackathon team? [Follow me on GitHub](https://github.com/SujalShrestha-sys) or [open an issue](https://github.com/SujalShrestha-sys/SujalShrestha-sys/issues/new) and say hi.
