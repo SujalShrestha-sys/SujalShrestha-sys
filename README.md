@@ -1,129 +1,95 @@
-
-<img src="./assets/terminal.svg" width="100%" alt="Animated developer terminal" />
-
-<div align="center">
-
-  <a href="https://github.com/SujalShrestha-sys">
-    <img src="https://komarev.com/ghpvc/?username=SujalShrestha-sys&label=PROFILE+SIGNALS&color=7c3aed&style=for-the-badge" alt="Profile views" />
-  </a>
-  <a href="https://github.com/SujalShrestha-sys?tab=followers">
-    <img src="https://img.shields.io/github/followers/SujalShrestha-sys?label=NETWORK&style=for-the-badge&logo=github&color=2563eb&labelColor=090511" alt="GitHub followers" />
-  </a>
-  <a href="https://github.com/SujalShrestha-sys?tab=repositories">
-    <img src="https://img.shields.io/badge/FOCUS-FULL--STACK-ef4444?style=for-the-badge&labelColor=090511" alt="Full-stack focus" />
-  </a>
-
-</div>
-
-## `> system.profile`
-
-```yaml
-name: SUJAL SHRESTHA
-role: Full-Stack Developer
-mission: Learn continuously and build useful, reliable software
-current_focus:
-  - Strengthening full-stack fundamentals
-  - Building practical end-to-end applications
-  - Growing through deliberate practice
-operating_mode: Learn deeply. Build carefully. Improve consistently.
-```
-
-<img src="./assets/signal-bar.svg" width="100%" alt="Animated neon signal divider" />
-
-## `> tech.arsenal`
+<img src="./assets/hero.svg" width="100%" alt="Sujal Shrestha spelled out in toy blocks on a studded baseplate, with a block character saying: I build web and mobile apps" />
 
 <div align="center">
 
-  <img src="https://skillicons.dev/icons?i=ts,js,java,python,react,nextjs,nodejs,nestjs,tailwind,prisma,mysql,docker,git,github,jest,figma&perline=8&theme=dark" alt="TypeScript, JavaScript, Java, Python, React, Next.js, Node.js, NestJS, Tailwind CSS, Prisma, MySQL, Docker, Git, GitHub, Jest, and Figma" />
-
-  <br /><br />
-
-  `TypeScript` · `JavaScript` · `Java` · `Python` · `React` · `Next.js`<br />
-  `NestJS` · `Node.js` · `Prisma` · `MySQL` · `Tailwind CSS` · `Git`
+[![Followers](https://img.shields.io/github/followers/SujalShrestha-sys?label=Followers&style=for-the-badge&logo=github&logoColor=white&color=1684e8&labelColor=1b1d22)](https://github.com/SujalShrestha-sys?tab=followers) ![Profile visits](https://komarev.com/ghpvc/?username=SujalShrestha-sys&label=Visits&color=00a651&style=for-the-badge)
 
 </div>
 
-## `> live.telemetry`
+## 👋 About
 
-<div align="center">
+I'm Sujal, a full-stack developer who turns ideas into working web and mobile apps. I care about clean architecture, solid backends and actually shipping things.
 
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SujalShrestha-sys&theme=github_dark" alt="Live GitHub statistics" />
-  <img width="49%" src="https://streak-stats.demolab.com?user=SujalShrestha-sys&hide_border=true&background=0D1117&ring=8B5CF6&fire=EF4444&currStreakLabel=60A5FA&sideLabels=CBD5E1&dates=64748B&currStreakNum=F8FAFC&sideNums=F8FAFC" alt="Live GitHub contribution streak" />
+- 🧱 **Main build:** React and Next.js up front, Node.js and NestJS behind, Prisma and PostgreSQL underneath
+- 📱 **Mobile:** cross-platform apps with React Native, Expo and Expo Router
+- 🎯 **Current quest:** building complete end-to-end apps and going deeper on backend architecture
+- 🤝 **Co-op:** open to hackathons and team projects
 
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SujalShrestha-sys&theme=github_dark" alt="Repositories by language" />
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=SujalShrestha-sys&theme=github_dark" alt="Most committed languages" />
-
-  <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SujalShrestha-sys&theme=github_dark" alt="Live GitHub contribution summary" />
-
-</div>
-
-## `> contribution.stream`
-
-<div align="center">
-
-  <a href="https://github.com/SujalShrestha-sys">
-    <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=SujalShrestha-sys&bg_color=070510&color=a78bfa&line=3b82f6&point=ef4444&area=true&area_color=7c3aed&hide_border=true&custom_title=CONTRIBUTION%20SIGNAL" alt="Live GitHub contribution activity graph" />
-  </a>
-
-</div>
-
-## `> featured.repositories`
+## 🕹️ Experiences
 
 <table>
   <tr>
-    <td width="50%">
-      <h3><a href="https://github.com/SujalShrestha-sys/nestjs-crud-practice">01 / NestJS CRUD Practice</a></h3>
-      <p>Backend architecture with Prisma, Better Auth, validation, role-based access control, and Arcjet protection.</p>
-      <p><code>TypeScript</code> <code>NestJS</code> <code>Prisma</code> <code>RBAC</code></p>
-      <a href="https://github.com/SujalShrestha-sys/nestjs-crud-practice"><strong>View repository →</strong></a>
+    <td width="50%" valign="top">
+      <a href="https://github.com/SujalShrestha-sys/MealMate"><img src="./assets/meal-mate.svg" width="100%" alt="MealMate food stall built from blocks" /></a>
+      <h3>MealMate</h3>
+      <p>Campus meal ordering with weekly and monthly plans, pickup time slots and Khalti payments, so students can skip the queue.</p>
+      <p><code>React</code> <code>Express</code> <code>Prisma</code> <code>PostgreSQL</code></p>
+      <a href="https://meal-mate-frontend-rho.vercel.app"><img src="./assets/btn-play.svg" height="36" alt="Play live demo" /></a>
+      <a href="https://github.com/SujalShrestha-sys/MealMate"><img src="./assets/btn-code.svg" height="36" alt="View MealMate code" /></a>
     </td>
-    <td width="50%">
-      <h3><a href="https://github.com/SujalShrestha-sys/ClashAThon-TheFrictionFixers-MeroPaalo">02 / MeroPaalo</a></h3>
-      <p>A queue-management system backend created by The Friction Fixers for Clash-A-Thon.</p>
-      <p><code>JavaScript</code> <code>Backend</code> <code>Hackathon</code></p>
-      <a href="https://github.com/SujalShrestha-sys/ClashAThon-TheFrictionFixers-MeroPaalo"><strong>View repository →</strong></a>
+    <td width="50%" valign="top">
+      <a href="https://github.com/SujalShrestha-sys/ClashAThon-TheFrictionFixers-MeroPaalo"><img src="./assets/mero-paalo.svg" width="100%" alt="Block characters waiting in a numbered queue" /></a>
+      <h3>MeroPaalo</h3>
+      <p>Queue management backend with departments, counters, tokens and public status pages. Built with team The Friction Fixers for Clash-A-Thon.</p>
+      <p><code>Node.js</code> <code>MongoDB</code> <code>JWT</code> <code>Hackathon</code></p>
+      <a href="https://github.com/SujalShrestha-sys/ClashAThon-TheFrictionFixers-MeroPaalo"><img src="./assets/btn-code.svg" height="36" alt="View MeroPaalo code" /></a>
     </td>
   </tr>
   <tr>
-    <td width="50%">
-      <h3><a href="https://github.com/SujalShrestha-sys/MealMate">03 / MealMate</a></h3>
-      <p>A smart campus meal subscription and ordering platform with scheduling, payments, inventory, and feedback.</p>
-      <p><code>React</code> <code>Node.js</code> <code>Prisma</code> <code>PostgreSQL</code></p>
-      <a href="https://github.com/SujalShrestha-sys/MealMate"><strong>View repository →</strong></a>
+    <td width="50%" valign="top">
+      <a href="https://github.com/SujalShrestha-sys/nestjs-crud-practice"><img src="./assets/hackathon-api.svg" width="100%" alt="Winners podium between two server racks" /></a>
+      <h3>Hackathon API</h3>
+      <p>An API for running hackathons: join events, submit projects, manage roles. Includes Swagger docs, health checks, Jest tests and Arcjet protection.</p>
+      <p><code>NestJS</code> <code>Prisma</code> <code>Better Auth</code> <code>Docker</code></p>
+      <a href="https://github.com/SujalShrestha-sys/nestjs-crud-practice"><img src="./assets/btn-code.svg" height="36" alt="View Hackathon API code" /></a>
     </td>
-    <td width="50%">
-      <h3><a href="https://github.com/SujalShrestha-sys/Terminal-Adventure">04 / Terminal Adventure</a></h3>
-      <p>A terminal-based player-versus-enemy game featuring attack, block, and healing mechanics.</p>
-      <p><code>Python</code> <code>Game Logic</code> <code>CLI</code></p>
-      <a href="https://github.com/SujalShrestha-sys/Terminal-Adventure"><strong>View repository →</strong></a>
+    <td width="50%" valign="top">
+      <a href="https://github.com/SujalShrestha-sys/NearFix-Community-Repair-Registry"><img src="./assets/near-fix.svg" width="100%" alt="Block character with a wrench outside a house" /></a>
+      <h3>NearFix</h3>
+      <p>Connects people who have broken items with local repairers. They post a request, a repairer accepts the job. A university group project.</p>
+      <p><code>Java EE</code> <code>MySQL</code> <code>Tomcat</code></p>
+      <a href="https://github.com/SujalShrestha-sys/NearFix-Community-Repair-Registry"><img src="./assets/btn-code.svg" height="36" alt="View NearFix code" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/SujalShrestha-sys/Library_Book_Management_System"><img src="./assets/library.svg" width="100%" alt="Block library with full bookshelves" /></a>
+      <h3>Library Manager</h3>
+      <p>Librarians manage the books and see the stats. Borrowers check books out, return them and look back at their history.</p>
+      <p><code>React</code> <code>Express</code> <code>MongoDB</code></p>
+      <a href="https://github.com/SujalShrestha-sys/Library_Book_Management_System"><img src="./assets/btn-code.svg" height="36" alt="View Library Manager code" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/SujalShrestha-sys/Terminal-Adventure"><img src="./assets/terminal-adventure.svg" width="100%" alt="Block player with a sword facing an enemy" /></a>
+      <h3>Terminal Adventure</h3>
+      <p>A turn-based fight in your terminal. Attack, block or heal, and get the enemy to 0 HP before it gets you.</p>
+      <p><code>Python</code> <code>CLI game</code></p>
+      <a href="https://github.com/SujalShrestha-sys/Terminal-Adventure"><img src="./assets/btn-code.svg" height="36" alt="View Terminal Adventure code" /></a>
     </td>
   </tr>
 </table>
 
 <div align="center">
 
-  <a href="https://github.com/SujalShrestha-sys?tab=repositories">
-    <img src="https://img.shields.io/badge/VIEW_ALL_REPOSITORIES-8b5cf6?style=for-the-badge&logo=github&logoColor=white&labelColor=090511" alt="View all repositories" />
-  </a>
+**[See all my repositories](https://github.com/SujalShrestha-sys?tab=repositories)**
 
 </div>
 
-## `> establish.connection`
+## 🎒 Inventory
+
+<img src="./assets/inventory.svg" width="100%" alt="Tech stack: TypeScript, JavaScript, Java, Python, React, Next.js, React Native, Expo, Node.js, NestJS, Express, Prisma, PostgreSQL, MySQL, MongoDB, Tailwind CSS, Docker, Git, GitHub, Jest and Figma" />
+
+## 🏆 Leaderboard
 
 <div align="center">
 
-  <a href="https://github.com/SujalShrestha-sys">
-    <img src="https://img.shields.io/badge/GitHub-Follow-8b5cf6?style=for-the-badge&logo=github&logoColor=white&labelColor=090511" alt="Follow on GitHub" />
-  </a>
-  <a href="https://github.com/SujalShrestha-sys?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore-Projects-2563eb?style=for-the-badge&logo=github&logoColor=white&labelColor=090511" alt="Explore projects" />
-  </a>
-  <a href="https://github.com/SujalShrestha-sys/nestjs-crud-practice/issues">
-    <img src="https://img.shields.io/badge/Collaborate-Issues-ef4444?style=for-the-badge&logo=github&logoColor=white&labelColor=090511" alt="Collaborate through GitHub issues" />
-  </a>
+  <img width="49%" src="https://streak-stats.demolab.com?user=SujalShrestha-sys&hide_border=true&border_radius=12&background=1B1D22&ring=1684E8&fire=FFC928&currStreakLabel=FFC928&sideLabels=FFFFFF&dates=A9B0BC&currStreakNum=FFFFFF&sideNums=FFFFFF&stroke=3A3F4A" alt="GitHub contribution streak" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=SujalShrestha-sys&theme=github_dark" alt="Languages I commit in most" />
 
-  <img src="./assets/signal-bar.svg" width="100%" alt="" />
-
-  <sub>© Sujal Shrestha · Learning continuously, building deliberately, growing consistently.</sub>
+  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=SujalShrestha-sys&bg_color=1b1d22&color=ffffff&line=1684e8&point=ffc928&area=true&area_color=1684e8&hide_border=true&radius=12&custom_title=Contributions%20in%20the%20last%20month" alt="Contribution graph for the last month" />
 
 </div>
+
+## 💬 Join my server
+
+Got a project idea, or need one more player for a hackathon team? [Follow me on GitHub](https://github.com/SujalShrestha-sys) or [open an issue](https://github.com/SujalShrestha-sys/SujalShrestha-sys/issues/new) and say hi.
