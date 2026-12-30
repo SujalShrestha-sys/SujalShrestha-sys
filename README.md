@@ -18,52 +18,24 @@ I'm Sujal, a full-stack developer with a strong interest in AI: how the tools wo
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <a href="https://github.com/SujalShrestha-sys/MealMate"><img src="./assets/meal-mate.svg" width="100%" alt="MealMate food stall built from blocks" /></a>
       <h3>MealMate</h3>
-      <p>Campus meal ordering with weekly and monthly plans, pickup time slots and Khalti payments, so students can skip the queue.</p>
-      <p><code>React</code> <code>Express</code> <code>Prisma</code> <code>PostgreSQL</code></p>
-      <a href="https://meal-mate-frontend-rho.vercel.app"><img src="./assets/btn-play.svg" height="36" alt="Play live demo" /></a>
-      <a href="https://github.com/SujalShrestha-sys/MealMate"><img src="./assets/btn-code.svg" height="36" alt="View MealMate code" /></a>
+      <p>Campus meal ordering with pickup slots and Khalti payments.</p>
+      <a href="https://meal-mate-frontend-rho.vercel.app"><img src="./assets/btn-play.svg" height="26" alt="Play live demo" /></a>
+      <a href="https://github.com/SujalShrestha-sys/MealMate"><img src="./assets/btn-code.svg" height="26" alt="View MealMate code" /></a>
     </td>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <a href="https://github.com/SujalShrestha-sys/ClashAThon-TheFrictionFixers-MeroPaalo"><img src="./assets/mero-paalo.svg" width="100%" alt="Block characters waiting in a numbered queue" /></a>
       <h3>MeroPaalo</h3>
-      <p>Queue management backend with departments, counters, tokens and public status pages. Built with team The Friction Fixers for Clash-A-Thon.</p>
-      <p><code>Node.js</code> <code>MongoDB</code> <code>JWT</code> <code>Hackathon</code></p>
-      <a href="https://github.com/SujalShrestha-sys/ClashAThon-TheFrictionFixers-MeroPaalo"><img src="./assets/btn-code.svg" height="36" alt="View MeroPaalo code" /></a>
+      <p>Queue management backend, built with my team at Clash-A-Thon.</p>
+      <a href="https://github.com/SujalShrestha-sys/ClashAThon-TheFrictionFixers-MeroPaalo"><img src="./assets/btn-code.svg" height="26" alt="View MeroPaalo code" /></a>
     </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <a href="https://github.com/SujalShrestha-sys/nestjs-crud-practice"><img src="./assets/hackathon-api.svg" width="100%" alt="Winners podium between two server racks" /></a>
       <h3>Hackathon API</h3>
-      <p>An API for running hackathons: join events, submit projects, manage roles. Includes Swagger docs, health checks, Jest tests and Arcjet protection.</p>
-      <p><code>NestJS</code> <code>Prisma</code> <code>Better Auth</code> <code>Docker</code></p>
-      <a href="https://github.com/SujalShrestha-sys/nestjs-crud-practice"><img src="./assets/btn-code.svg" height="36" alt="View Hackathon API code" /></a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/SujalShrestha-sys/NearFix-Community-Repair-Registry"><img src="./assets/near-fix.svg" width="100%" alt="Block character with a wrench outside a house" /></a>
-      <h3>NearFix</h3>
-      <p>Connects people who have broken items with local repairers. They post a request, a repairer accepts the job. A university group project.</p>
-      <p><code>Java EE</code> <code>MySQL</code> <code>Tomcat</code></p>
-      <a href="https://github.com/SujalShrestha-sys/NearFix-Community-Repair-Registry"><img src="./assets/btn-code.svg" height="36" alt="View NearFix code" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/SujalShrestha-sys/Library_Book_Management_System"><img src="./assets/library.svg" width="100%" alt="Block library with full bookshelves" /></a>
-      <h3>Library Manager</h3>
-      <p>Librarians manage the books and see the stats. Borrowers check books out, return them and look back at their history.</p>
-      <p><code>React</code> <code>Express</code> <code>MongoDB</code></p>
-      <a href="https://github.com/SujalShrestha-sys/Library_Book_Management_System"><img src="./assets/btn-code.svg" height="36" alt="View Library Manager code" /></a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/SujalShrestha-sys/Terminal-Adventure"><img src="./assets/terminal-adventure.svg" width="100%" alt="Block player with a sword facing an enemy" /></a>
-      <h3>Terminal Adventure</h3>
-      <p>A turn-based fight in your terminal. Attack, block or heal, and get the enemy to 0 HP before it gets you.</p>
-      <p><code>Python</code> <code>CLI game</code></p>
-      <a href="https://github.com/SujalShrestha-sys/Terminal-Adventure"><img src="./assets/btn-code.svg" height="36" alt="View Terminal Adventure code" /></a>
+      <p>NestJS backend for running hackathons and project submissions.</p>
+      <a href="https://github.com/SujalShrestha-sys/nestjs-crud-practice"><img src="./assets/btn-code.svg" height="26" alt="View Hackathon API code" /></a>
     </td>
   </tr>
 </table>
